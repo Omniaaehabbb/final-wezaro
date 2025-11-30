@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Warezo - Product Catalog</title>
+
+  <!-- Bootstrap CSS (local) -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="assets/css/product_catalog.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="hamburger-menu" id="hamburgerMenu" onclick="toggleSidebar()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="logo">❄️ Warezo</div>
+        </div>
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="searchInput" placeholder="Search products, warehouses...">
+        </div>
+        <div class="header-right">
+            <div class="notification-bell">🔔</div>
+            
+           
+            <div class="cart-icon" onclick="openCart()">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+            <div class="user-avatar"></div>
+        </div>
+    </header>
+
+    <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+
+    <div class="main-wrapper">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-close" onclick="closeSidebar()">✕</div>
+            
+            <div class="sidebar-nav">
+                <div class="nav-item"><a href="Store_Dashboard.html" style="text-decoration: none; color: #000;">📊 Store Dashboard</a></div>
+                <div class="nav-item active"><a href="product_catalog.html" style="text-decoration: none;">📋 Product Catalog</a></div>
+                <div class="nav-item"><a href="orders.html" style="text-decoration: none; color: #000;">📦 Orders</a></div>
+                <div class="nav-item"><a href="order-tracking.html" style="text-decoration: none; color: #000;">📍 Order Tracking</a></div>
+                <div class="nav-item"><a href="profile-settings.html" style="text-decoration: none; color: #000;">⚙️ Profile Settings</a></div>
+            </div>
+
+            <div class="filters-section">
+                <div class="filter-section">
+                    <div class="filter-title">Filters</div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Categories ▼</div>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="cat-fruits" value="fruits" onchange="filterProducts()">
+                            <label for="cat-fruits">Fruits & Vegetables</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="cat-dairy" value="dairy" onchange="filterProducts()">
+                            <label for="cat-dairy">Dairy & Eggs</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="cat-packaged" value="packaged" onchange="filterProducts()">
+                            <label for="cat-packaged">Packaged Goods</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="cat-beverages" value="beverages" onchange="filterProducts()">
+                            <label for="cat-beverages">Beverages</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="cat-bakery" value="bakery" onchange="filterProducts()">
+                            <label for="cat-bakery">Bakery</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Warehouse Proximity ▼</div>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="proximity-local" value="0-10" onchange="filterProducts()">
+                            <label for="proximity-local">Local (within 10 miles)</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="proximity-regional" value="10-50" onchange="filterProducts()">
+                            <label for="proximity-regional">Regional (10-50 miles)</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="proximity-national" value="50+" onchange="filterProducts()">
+                            <label for="proximity-national">National (50+ miles)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Price Range ▼</div>
+                    <div class="filter-options">
+                        <div class="filter-option">
+                            <input type="checkbox" id="price-0-10" value="0-10" onchange="filterProducts()">
+                            <label for="price-0-10">$0 - $10</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="price-10-25" value="10-25" onchange="filterProducts()">
+                            <label for="price-10-25">$10 - $25</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="price-25-50" value="25-50" onchange="filterProducts()">
+                            <label for="price-25-50">$25 - $50</label>
+                        </div>
+                        <div class="filter-option">
+                            <input type="checkbox" id="price-50-plus" value="50+" onchange="filterProducts()">
+                            <label for="price-50-plus">$50+</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           <a href="login.html"> <button class="logout-btn">Logout</button></a>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-bar">
+                <div class="all-products-title">All Products</div>
+                <div>
+                    <span style="margin-right: 10px;">Sort by:</span>
+                    <select class="sort-select" id="sortSelect" onchange="sortProducts()">
+                        <option value="relevant">Relevance</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be inserted here -->
+            </div>
+        </main>
+    </div>
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">🛒 Shopping Cart</h2>
+                <button class="close-btn" onclick="closeCart()">&times;</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-summary" id="cartSummary"></div>
+        </div>
+    </div>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-white border-top mt-4">
+    <div class="container text-center small text-muted">
+      © 2024 Warezo. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/product_catalog.js"></script>
+</body>
+</html>

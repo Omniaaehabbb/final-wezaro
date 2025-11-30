@@ -1,0 +1,212 @@
+:root {
+  --primary: #2563eb;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --bg: #f8fafc;
+  --sidebar-width: 250px;
+}
+
+/* General Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: #0f172a;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Sidebar */
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-width);
+  height: 100%;
+  background-color: var(--card);
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+#sidebar.active {
+  transform: translateX(-100%);
+}
+
+.sidebar-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-header .bi {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.sidebar-header .brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Sidebar Navigation */
+.nav-item {
+  margin: 15px 0;
+}
+
+.nav-link {
+  color: #0f172a;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.nav-link:hover, .nav-link.active {
+  background-color: var(--primary);
+  color: white;
+}
+
+.nav-link i {
+  margin-right: 10px;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+/* Main Area */
+.main-area {
+  margin-left: var(--sidebar-width);
+  transition: margin-left 0.3s ease-in-out;
+  padding-top: 70px; /* Space for topbar */
+}
+
+#sidebar.active ~ .main-area {
+  margin-left: 0;
+}
+
+/* Topbar styles */
+.topbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar .icon-btn {
+  font-size: 1.5rem;
+  color: var(--primary);
+  padding: 5px;
+  transition: color 0.3s;
+}
+
+.topbar .icon-btn:hover {
+  color: #0d6efd; /* Change to the primary color when hovering */
+}
+
+.topbar .d-flex {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar .d-flex.align-items-center {
+  gap: 20px;
+}
+
+/* Profile Styles */
+.profile img {
+  width: 40px; /* زيادة حجم الصورة قليلاً */
+  height: 40px; /* التأكد من أن الصورة متساوية في العرض والطول */
+  border-radius: 50%; /* جعل الصورة دائرية */
+  object-fit: cover; /* لضمان تغطية الصورة داخل الدائرة بدون تشويه */
+}
+
+.avatar div {
+  text-align: left;
+  margin-left: 10px; /* مسافة بين الصورة واسم المستخدم */
+}
+
+.avatar .fw-semibold {
+  font-size: 1rem;
+  color: #333;
+}
+
+.avatar .small {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+
+/* Card Styles */
+.card {
+  background-color: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.stat-meta {
+  font-size: 0.75rem;
+}
+
+/* Notifications */
+.notification, .notification.warning {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.notification.warning {
+  background-color: #fff8e1;
+}
+
+/* Footer */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  padding: 10px;
+  text-align: center;
+}
+
+.footer .container {
+  font-size: 0.875rem;
+  color: var(--muted);
+}

@@ -1,0 +1,50 @@
+/* orders.css */
+:root{
+  --primary:#2563eb;
+  --muted:#6b7280;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+
+*{box-sizing:border-box}
+body{ margin:0; font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background:var(--bg); color:#0f172a; }
+
+/* Layout */
+.d-flex{display:flex}
+.sidebar{
+  width:220px;
+  min-height:100vh;
+  border-right:1px solid rgba(15,23,42,0.04);
+  display:flex;
+  flex-direction:column;
+}
+.sidebar-header .brand{ font-size:1.05rem; }
+.sidebar .nav-link{ color:#334155; padding:10px 12px; border-radius:6px; margin:4px 6px; display:flex; align-items:center; gap:8px; }
+.sidebar .nav-link.active{ background:#eef2ff; color:var(--primary); font-weight:600; }
+.sidebar-footer{ margin-top:auto; }
+
+/* Topbar */
+.topbar{ height:64px; border-bottom:1px solid rgba(15,23,42,0.04); background:#fff; display:flex; align-items:center; justify-content:space-between; padding:0 1rem; }
+.topbar .avatar{ width:44px; height:44px; object-fit:cover; border-radius:8px; }
+
+/* Cards and table */
+.card{ background:var(--card); border-radius:12px; box-shadow:0 6px 18px rgba(15,23,42,0.03); border:none; }
+.table thead th{ background:transparent; border-bottom:2px solid rgba(15,23,42,0.04); }
+
+/* Badges */
+.badge-status { padding:6px 10px; border-radius:8px; font-weight:600; }
+.badge-pending{ background:#fff7ed; color:#d97706; }
+.badge-processing{ background:#eef2ff; color:#0f172a; }
+.badge-dispatched{ background:#fff4f2; color:#be123c; }
+.badge-delivered{ background:#e6ffef; color:#166534; }
+.badge-cancelled{ background:#fff0f0; color:#9b1c1c; }
+
+/* Modal details */
+.order-line { display:flex; gap:12px; align-items:center; padding:10px 0; border-bottom:1px dashed rgba(15,23,42,0.04); }
+.product-thumb{ width:64px; height:64px; object-fit:cover; border-radius:8px; }
+
+/* Responsive */
+@media (max-width: 992px){
+  .sidebar{ display:none; }
+  #toggleSidebar{ display:inline-block; }
+}

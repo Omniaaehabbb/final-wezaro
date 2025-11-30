@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Warezo - Cart Product</title>
+
+  <!-- Bootstrap CSS (local) -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="assets/css/cart_product.css">
+</head>
+<body>
+
+  <body>
+    <script src="js/bootstrap.bundle.js"></script>
+  
+<body class="bg-light">
+
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- SIDEBAR -->
+      <aside class="col-md-2 sidebar d-none d-md-flex flex-column p-3 vh-100">
+        <div>
+          <!-- <img src="assets/images/Selection(1).png" alt="Logo" class="img-fluid" style="max-width:120px;"> -->
+           <div class="logo">❄️ Warezo</div>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2"><a class="nav-link text-dark" href="store_dashboard.html">📊 Store Dashboard</a></li>
+            <li class="nav-item mb-2"><a class="nav-link text-dark" href="product_catalog.html">📦 Product Catalog</a></li>
+            <li class="nav-item mb-2"><a class="nav-link text-dark" href="orders.html">🧾 Orders</a></li>
+            <li class="nav-item mb-2"><a class="nav-link text-dark" href="order-tracking.html">🚚 Order Tracking</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="profile-settings.html">⚙️ Profile Settings</a></li>
+          </ul>
+        </div>
+        
+        <div class="mt-auto">
+          <a href="login.html"><button class="btn btn-danger w-100">Logout</button></a>
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="col-md-6 p-4">
+        <h4 class="mb-3">Shopping Cart (4 Items)</h4>
+        <div class="card mb-4 p-3">
+
+          <!-- Item 1 -->
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="d-flex align-items-center">
+              <img src="assets/images/Selection(3).png" 
+                   class="img-fluid rounded me-3" style="width: 70px; height: 70px;" alt="Coffee Beans">
+              <div>
+                <h6 class="mb-0">Premium Organic Coffee Beans</h6>
+                <small class="text-muted">Dark Roast, 1kg Bag</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <input type="number" class="form-control me-2" style="width: 70px;" value="1" min="1">
+              <span class="fw-bold me-3">$25</span>
+              <a href="product_catalog.html" class="text-decoration-none me-2">Edit</a>
+              <a href="#" class="text-danger text-decoration-none">Remove</a>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="d-flex align-items-center">
+              <img src="assets/images/Selection(4).png"
+                   class="img-fluid rounded me-3" style="width: 70px; height: 70px;" alt="Tea">
+              <div>
+                <h6 class="mb-0">Organic Green Tea</h6>
+                <small class="text-muted">Herbal, 250g Pack</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <input type="number" class="form-control me-2" style="width: 70px;" value="2" min="1">
+              <span class="fw-bold me-3">$15</span>
+              <a href="product_catalog.html" class="text-decoration-none me-2">Edit</a>
+              <a href="#" class="text-danger text-decoration-none">Remove</a>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="d-flex align-items-center">
+              <img src="assets/images/Selection(5).png" 
+                   class="img-fluid rounded me-3" style="width: 70px; height: 70px;" alt="Cookies">
+              <div>
+                <h6 class="mb-0">Almond Cookies</h6>
+                <small class="text-muted">Box of 12 pcs</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <input type="number" class="form-control me-2" style="width: 70px;" value="1" min="1">
+              <span class="fw-bold me-3">$10</span>
+              <a href="product_catalog.html" class="text-decoration-none me-2">Edit</a>
+              <a href="#" class="text-danger text-decoration-none">Remove</a>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+              <img src="assets/images/Selection(6).png" 
+                   class="img-fluid rounded me-3" style="width: 70px; height: 70px;" alt="Honey">
+              <div>
+                <h6 class="mb-0">Natural Honey</h6>
+                <small class="text-muted">500ml Glass Jar</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <input type="number" class="form-control me-2" style="width: 70px;" value="3" min="1">
+              <span class="fw-bold me-3">$12</span>
+              <a href="product_catalog.html" class="text-decoration-none me-2">Edit</a>
+              <a href="#" class="text-danger text-decoration-none">Remove</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- DELIVERY INFORMATION -->
+        <div class="card p-4">
+          <h5 class="mb-4">Delivery Information</h5>
+          <form>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label">Recipient Name</label>
+                <input type="text" class="form-control" value="Retail Store Manager">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Contact Number</label>
+                <input type="text" class="form-control" value="+1 (555) 123-4567">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Address Line 1</label>
+                <input type="text" class="form-control" value="123 Market Street">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Address Line 2 (Optional)</label>
+                <input type="text" class="form-control" value="Suite 100">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">City</label>
+                <input type="text" class="form-control" value="Businessville">
+              </div>
+              <div class="col-sm-3">
+                <label class="form-label">State</label>
+                <input type="text" class="form-control" value="CA">
+              </div>
+              <div class="col-sm-3">
+                <label class="form-label">Postal Code</label>
+                <input type="text" class="form-control" value="90210">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Country</label>
+                <select class="form-select"><option>United States</option></select>
+              </div>
+              <div class="col-sm-3">
+                <label class="form-label">Preferred Date</label>
+                <input type="date" class="form-control" value="2024-08-15">
+              </div>
+              <div class="col-sm-3">
+                <label class="form-label">Preferred Time</label>
+                <select class="form-select"><option>10:00 AM - 12:00 PM</option></select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Delivery Instructions</label>
+                <textarea class="form-control" rows="2">Leave packages at the back entrance.</textarea>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h6>Billing Information</h6>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="sameBilling" checked>
+                <label class="form-check-label" for="sameBilling">Same as delivery address</label>
+              </div>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!-- RIGHT -->
+      <aside class="col-md-4 p-4">
+        <div class="card p-3 order-card mb-4">
+          <h6 class="mb-3">Order Summary</h6>
+          <div class="d-flex justify-content-between"><span>Subtotal (4 items)</span><span>$62</span></div>
+          <div class="d-flex justify-content-between"><span>Shipping</span><span>$5.00</span></div>
+          <div class="d-flex justify-content-between"><span>Taxes (8%)</span><span>$5.36</span></div>
+          <div class="d-flex justify-content-between"><span>Discount</span><span class="text-success">- $0.00</span></div>
+          <hr>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold">Total</span>
+            <span class="total-amount">$72.36</span>
+          </div>
+          <button class="btn btn-primary w-100 mt-3">Place Order</button>
+        </div>
+        <div class="card p-3">
+          <h6 class="mb-3">Payment Options</h6>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="payment" id="credit" checked>
+            <label class="form-check-label" for="credit">Credit / Debit Card</label>
+          </div>
+          <div class="mb-2"><input type="text" class="form-control" placeholder="Card Number"></div>
+          <div class="mb-2"><input type="text" class="form-control" placeholder="Cardholder Name"></div>
+          <div class="row">
+            <div class="col-6 mb-2"><input type="text" class="form-control" placeholder="MM/YY"></div>
+            <div class="col-6 mb-2"><input type="text" class="form-control" placeholder="CVV"></div>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="payment" id="wallet">
+            <label class="form-check-label" for="wallet">Mobile Wallet</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="payment" id="cash">
+            <label class="form-check-label" for="cash">Cash on Delivery</label>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+
+<!-- Footer -->
+  <footer class="py-4 bg-white border-top mt-4">
+    <div class="container text-center small text-muted">
+      © 2024 Warezo. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/cart_product.js"></script>
+</body>
+</html>

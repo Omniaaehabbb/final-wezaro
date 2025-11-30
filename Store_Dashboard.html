@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Warezo - Store Dashboard</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- Dashboard Layout -->
+  <link rel="stylesheet" href="assets/css/store_dashboard.css">
+
+</head>
+
+<body>
+  <div class="d-flex" id="app-root">
+
+    <!-- SIDEBAR -->
+    <nav id="sidebar" class="sidebar bg-white">
+      <div class="sidebar-header text-center py-4">
+        <i class="bi bi-warehouse-fill fs-3 text-primary"></i>
+        <div class="brand mt-2 fw-bold">Warezo</div>
+      </div>
+
+      <ul class="nav flex-column px-2">
+        <li class="nav-item"><a href="Store_Dashboard.html" class="nav-link active"><i class="bi bi-speedometer2 me-2"></i> Dashboard</a></li>
+        <li class="nav-item"><a href="product_catalog.html" class="nav-link"><i class="bi bi-box-seam me-2"></i> Product Catalog</a></li>
+        <li class="nav-item"><a href="orders.html" class="nav-link"><i class="bi bi-bag-check me-2"></i> Orders</a></li>
+        <li class="nav-item"><a href="order-tracking.html" class="nav-link"><i class="bi bi-truck me-2"></i> Tracking</a></li>
+        <li class="nav-item"><a href="profile-settings.html" class="nav-link"><i class="bi bi-gear me-2"></i> Settings</a></li>
+      </ul>
+
+      <div class="sidebar-footer px-3 mt-auto pb-4">
+        <button id="logoutButton" class="btn btn-outline-danger w-100">
+          <i class="bi bi-box-arrow-left me-2" ></i> Logout
+        </button>
+      </div>
+    </nav>
+
+    <!-- MAIN AREA -->
+    <div class="flex-grow-1 main-area">
+
+      <!-- TOPBAR -->
+<!-- TOPBAR -->
+<header class="topbar d-flex align-items-center justify-content-between px-4">
+  <div class="d-flex align-items-center gap-3">
+    <button id="toggleSidebar" class="btn btn-light btn-sm"><i class="bi bi-list"></i></button>
+
+    <form id="searchForm" class="d-flex align-items-center">
+      <input id="searchInput" class="form-control form-control-sm" placeholder="Search products, orders...">
+      <button class="btn btn-primary btn-sm ms-2" type="submit"><i class="bi bi-search"></i></button>
+    </form>
+  </div>
+
+  <div class="d-flex align-items-center gap-3">
+    <!-- Notification Icon -->
+    <a class="icon-btn" href="notifications.html"><i class="bi bi-bell"></i></a> <!-- إشعار -->
+    
+    <!-- Settings Icon -->
+    <a class="icon-btn" href="profile-settings.html"><i class="bi bi-gear"></i></a> <!-- إعدادات -->
+
+    <!-- Profile Icon with name -->
+    <div class="profile d-flex align-items-center gap-2">
+      <img src="assets/images/user.jpg" class="avatar" alt="Profile Image">
+      <div>
+        <div class="fw-semibold">RetailCo</div>
+        <div class="small text-muted">Store Owner</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+      <!-- CONTENT (Inside Consistent Container Layout Like Profile Page) -->
+      <main class="p-4">
+        <div class="container-fluid">
+          
+          <!-- WELCOME + STATS -->
+          <div class="row g-3 mb-4">
+            <div class="col-lg-8">
+              <div class="card p-3">
+                <h5 class="mb-1">Welcome back, RetailCo!</h5>
+                <p class="small text-muted mb-2">Here’s a snapshot of your store performance.</p>
+
+                <div class="d-flex gap-3 flex-wrap">
+                  <div class="stat">
+                    <div class="stat-value">1,240</div>
+                    <div class="stat-label">Total Orders</div>
+                    <div class="stat-meta small text-muted">Updated 5 min ago</div>
+                  </div>
+
+                  <div class="stat">
+                    <div class="stat-value">15</div>
+                    <div class="stat-label">Pending Deliveries</div>
+                    <div class="stat-meta small text-muted">Updated 10 min ago</div>
+                  </div>
+
+                  <div class="stat">
+                    <div class="stat-value">7</div>
+                    <div class="stat-label">Items in Cart</div>
+                    <div class="stat-meta small text-muted">Updated 1 hour ago</div>
+                  </div>
+
+                  <div class="stat">
+                    <div class="stat-value">85</div>
+                    <div class="stat-label">New Arrivals</div>
+                    <div class="stat-meta small text-muted">Updated 2 days ago</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="card p-3">
+                <h6>Sales This Week</h6>
+                <div class="fw-bold fs-4">EGP 32,450</div>
+                <div class="small text-muted">Compared to last week: <span class="text-success">+12%</span></div>
+
+                <div class="progress mt-3" style="height:8px;">
+                  <div class="progress-bar" role="progressbar" style="width:64%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- NOTIFICATIONS -->
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="notification p-3">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <h6 class="mb-1">New Product Categories Available</h6>
+                    <p class="small text-muted mb-2">Explore the updated product catalog with Organic & Sustainable categories.</p>
+                    <a href="product.html" class="btn btn-sm btn-primary">Browse Now</a>
+                  </div>
+                  <i class="bi bi-bag-check-fill fs-2 text-primary"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="notification warning p-3">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <h6 class="mb-1">Review Pending Order #WZO-9876</h6>
+                    <p class="small text-muted mb-2">An order from "Urban Market" is awaiting your confirmation.</p>
+                    <a href="order-details.html" class="btn btn-sm btn-warning">View Order</a>
+                  </div>
+                  <i class="bi bi-exclamation-triangle-fill fs-2 text-warning"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RECENT ORDERS TABLE -->
+          <div class="card p-3 mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h6 class="mb-0">Recent Orders</h6>
+              <div class="small text-muted">Showing last 5 orders</div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0" id="ordersTable">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Items</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- Filled by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- QUICK ACTIONS -->
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <i class="bi bi-box-seam fs-2 mb-2"></i>
+                <h6>Explore Products</h6>
+                <p class="small text-muted">Discover new items from our latest collections.</p>
+                <a href="product.html" class="btn btn-outline-primary btn-sm">Go</a>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <i class="bi bi-truck fs-2 mb-2"></i>
+                <h6>Track Shipments</h6>
+                <p class="small text-muted">Monitor active deliveries.</p>
+                <a href="order-tracking.html" class="btn btn-outline-primary btn-sm">Go</a>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card p-3 text-center">
+                <i class="bi bi-person-circle fs-2 mb-2"></i>
+                <h6>Manage Account</h6>
+                <p class="small text-muted">Update profile & store settings.</p>
+                <a href="profile-settings.html" class="btn btn-outline-primary btn-sm">Go</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer bg-white border-top text-center py-3">
+        <div class="container small text-muted">© 2024 Warezo. All rights reserved.</div>
+      </footer>
+
+    </div>
+  </div>
+   <script src="assets/js/store_dashboard.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const toggleSidebar = document.getElementById('toggleSidebar');
+    const sidebar = document.getElementById('sidebar');
+
+    toggleSidebar.addEventListener('click', function() {
+      sidebar.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

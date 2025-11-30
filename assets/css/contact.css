@@ -1,0 +1,43 @@
+/* General */
+body {
+    background: #f5f7fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+}
+
+/* Contact Info Box */
+.contact-info i {
+    font-size: 18px;
+}
+
+.social-icons i {
+    font-size: 22px;
+    margin-right: 12px;
+    color: #2563eb;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: #1747c5;
+    transform: translateY(-3px);
+}
+
+/* Contact Form */
+.contact-form button {
+    width: 150px;
+}
+
+.contact-form button:hover {
+    background: #1747c5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 0;
+    }
+}

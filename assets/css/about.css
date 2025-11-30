@@ -1,0 +1,149 @@
+/* ====================================
+   ROOT COLORS (نفس ألوان index.css)
+==================================== */
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #10b981;
+    --dark: #1f2937;
+    --light: #f9fafb;
+    --gray: #6b7280;
+    --light-gray: #e5e7eb;
+}
+
+/* ====================================
+   GLOBAL
+==================================== */
+body {
+    background: var(--light);
+    color: var(--dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+}
+
+/* ====================================
+   HERO SECTION (نفس تنسيق الهيرو في index)
+==================================== */
+.about-hero {
+    background: linear-gradient(to right, #2563eb, #3b82f6);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+/* ====================================
+   ABOUT CONTENT
+==================================== */
+.about-section {
+    padding: 80px 0;
+    background: white;
+}
+
+.about-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.about-text {
+    font-size: 1.1rem;
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+/* ====================================
+   INFO CARDS
+==================================== */
+.about-card {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-card i {
+    font-size: 2.3rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: var(--gray);
+}
+
+/* ====================================
+   TEAM SECTION
+==================================== */
+.team-section {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.team-card {
+    background: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.team-card h4 {
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.team-card span {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.team-card p {
+    color: var(--gray);
+    margin-top: 10px;
+}
+
+/* ====================================
+   RESPONSIVE
+==================================== */
+@media (max-width: 768px) {
+    .about-hero h1 {
+        font-size: 2.2rem;
+    }
+}
